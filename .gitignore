@@ -1,0 +1,12 @@
+.env
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Local data — never commit tenant data, keys, or the metadata DB
+data/
+chroma_db/
+uploads_encrypted/
+exports/
+.streamlit/secrets.toml
